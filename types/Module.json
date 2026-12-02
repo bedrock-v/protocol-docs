@@ -1,0 +1,45 @@
+{
+  "name": "Module",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "type",
+      "order": 0,
+      "type": "string",
+      "optional": false
+    },
+    {
+      "name": "uuid",
+      "order": 1,
+      "type": "mce__UUID",
+      "optional": false,
+      "constraints": {
+        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+      }
+    },
+    {
+      "name": "version",
+      "order": 2,
+      "type": "SemVersion",
+      "optional": false
+    },
+    {
+      "name": "description",
+      "order": 3,
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "language",
+      "order": 4,
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "entry",
+      "order": 5,
+      "type": "string",
+      "optional": true
+    }
+  ]
+}

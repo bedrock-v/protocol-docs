@@ -1,0 +1,19 @@
+{
+  "name": "LabelSetting",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "type",
+      "order": 0,
+      "type": "SettingType",
+      "optional": false,
+      "underlyingType": "uint8"
+    },
+    {
+      "name": "text",
+      "order": 1,
+      "type": "string",
+      "optional": false
+    }
+  ]
+}

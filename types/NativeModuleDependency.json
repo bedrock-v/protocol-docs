@@ -1,0 +1,30 @@
+{
+  "name": "NativeModuleDependency",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "module_name",
+      "order": 0,
+      "type": "string",
+      "optional": false
+    },
+    {
+      "name": "version",
+      "order": 1,
+      "type": "VersionSelectType | RelaxedSemVersion",
+      "optional": false,
+      "variants": [
+        "VersionSelectType",
+        "RelaxedSemVersion"
+      ],
+      "controlType": "uint32"
+    },
+    {
+      "name": "optional",
+      "order": 2,
+      "type": "boolean",
+      "optional": true,
+      "default": false
+    }
+  ]
+}

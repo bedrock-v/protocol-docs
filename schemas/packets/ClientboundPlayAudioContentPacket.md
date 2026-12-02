@@ -11,5 +11,6 @@ flowchart LR
   ROOT -->|"Playback Content"| SignedAudioContent["SignedAudioContent"]
   ROOT -->|"Playback Type"| AudioContentPlaybackType["AudioContentPlaybackType"]
   ROOT -->|"Play Sound"| PlaySoundPacketPayload["PlaySoundPacketPayload"]
+  ROOT -->|"Fade Out Seconds"| float["float"]
 ```
 

@@ -1,0 +1,5 @@
+{
+  "name": "RelaxedSemVersion",
+  "kind": "alias",
+  "type": "string"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "DropdownOption",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "name",
+      "order": 0,
+      "type": "string",
+      "optional": false,
+      "constraints": {
+        "minLength": 1
+      }
+    },
+    {
+      "name": "text",
+      "order": 1,
+      "type": "string",
+      "optional": false,
+      "constraints": {
+        "minLength": 1
+      }
+    }
+  ]
+}

@@ -5,7 +5,7 @@
     {
       "name": "Achievement ID",
       "order": 0,
-      "type": "MinecraftEventing__AchievementIds",
+      "type": "Social__Achievements__AchievementIds",
       "optional": false,
       "underlyingType": "uint8",
       "serialization": [

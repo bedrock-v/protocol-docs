@@ -33,14 +33,8 @@
       "optional": false
     },
     {
-      "name": "All Steps",
-      "order": 4,
-      "type": "string[]",
-      "optional": false
-    },
-    {
       "name": "Current Length In Ticks",
-      "order": 5,
+      "order": 4,
       "type": "uint64",
       "optional": false,
       "serialization": [
@@ -52,7 +46,7 @@
     },
     {
       "name": "Total Length In Ticks",
-      "order": 6,
+      "order": 5,
       "type": "uint64",
       "optional": false,
       "serialization": [
@@ -64,7 +58,7 @@
     },
     {
       "name": "Enabled",
-      "order": 7,
+      "order": 6,
       "type": "boolean",
       "optional": false
     }

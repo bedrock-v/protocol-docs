@@ -1,0 +1,12 @@
+{
+  "name": "SettingType",
+  "kind": "enum",
+  "underlyingType": "uint8",
+  "values": [
+    "label",
+    "slider",
+    "toggle",
+    "dropdown",
+    "multiselect"
+  ]
+}

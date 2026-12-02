@@ -1,11 +1,11 @@
-# Bedrock Protocol Docs - r/26_u7
+# Bedrock Protocol Docs - r/27_u0
 
-- Build: 1.26.70.26
-- Minecraft version: 1.26.70
-- Protocol version: 2259
+- Build: 1.27.0.20
+- Minecraft version: 1.27.0
+- Protocol version: 2269
 
 ## Folders
-- packets/ - packet schemas (244)
-- enums/ - enum schemas (172)
-- types/ - type schemas (385)
+- packets/ - packet schemas (245)
+- enums/ - enum schemas (175)
+- types/ - type schemas (405)
 - schemas/ - mermaid diagram markdown per item

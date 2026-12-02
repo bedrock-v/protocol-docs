@@ -1,0 +1,21 @@
+{
+  "name": "PackDependency",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "uuid",
+      "order": 0,
+      "type": "mce__UUID",
+      "optional": false,
+      "constraints": {
+        "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+      }
+    },
+    {
+      "name": "version",
+      "order": 1,
+      "type": "SemVersion",
+      "optional": false
+    }
+  ]
+}

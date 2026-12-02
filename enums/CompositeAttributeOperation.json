@@ -1,0 +1,9 @@
+{
+  "name": "CompositeAttributeOperation",
+  "kind": "enum",
+  "underlyingType": "int32",
+  "values": [
+    "OVERRIDE",
+    "ALPHA_BLEND"
+  ]
+}

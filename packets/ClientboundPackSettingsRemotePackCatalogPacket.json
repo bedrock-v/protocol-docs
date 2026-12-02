@@ -1,0 +1,14 @@
+{
+  "name": "ClientboundPackSettingsRemotePackCatalogPacket",
+  "kind": "packet",
+  "id": 368,
+  "description": "",
+  "fields": [
+    {
+      "name": "Packs",
+      "order": 0,
+      "type": "RemotePackSettingsPack[]",
+      "optional": false
+    }
+  ]
+}

@@ -28,6 +28,13 @@
       "order": 3,
       "type": "PlaySoundPacketPayload",
       "optional": false
+    },
+    {
+      "name": "Fade Out Seconds",
+      "order": 4,
+      "type": "float",
+      "optional": true,
+      "default": 0.0
     }
   ]
 }

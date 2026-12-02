@@ -5,26 +5,30 @@
     {
       "name": "FromAttribute",
       "order": 0,
-      "type": "BoolAttributeData | FloatAttributeData | ColorAttributeData | StringAttributeData",
+      "type": "BoolAttributeData | FloatAttributeData | ColorAttributeData | StringAttributeData | LightingAttributeData | AtmosphereAttributeData",
       "optional": false,
       "variants": [
         "BoolAttributeData",
         "FloatAttributeData",
         "ColorAttributeData",
-        "StringAttributeData"
+        "StringAttributeData",
+        "LightingAttributeData",
+        "AtmosphereAttributeData"
       ],
       "controlType": "uint32"
     },
     {
       "name": "ToAttribute",
       "order": 1,
-      "type": "BoolAttributeData | FloatAttributeData | ColorAttributeData | StringAttributeData",
+      "type": "BoolAttributeData | FloatAttributeData | ColorAttributeData | StringAttributeData | LightingAttributeData | AtmosphereAttributeData",
       "optional": false,
       "variants": [
         "BoolAttributeData",
         "FloatAttributeData",
         "ColorAttributeData",
-        "StringAttributeData"
+        "StringAttributeData",
+        "LightingAttributeData",
+        "AtmosphereAttributeData"
       ],
       "controlType": "uint32"
     },

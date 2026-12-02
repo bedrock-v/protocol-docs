@@ -1,0 +1,14 @@
+{
+  "name": "ClientboundShiftCollectionsPacket",
+  "kind": "packet",
+  "id": 369,
+  "description": "Sent before texture shift initialization. Does not initialize or start any collection.",
+  "fields": [
+    {
+      "name": "Collections",
+      "order": 0,
+      "type": "ShiftCollection[]",
+      "optional": false
+    }
+  ]
+}

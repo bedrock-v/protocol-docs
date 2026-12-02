@@ -1,0 +1,10 @@
+{
+  "name": "VersionSelectType",
+  "kind": "enum",
+  "underlyingType": "int32",
+  "values": [
+    "alpha",
+    "beta",
+    "internal"
+  ]
+}

@@ -11,7 +11,6 @@ flowchart LR
   ROOT -->|"Collection Name"| string["string"]
   ROOT -->|"From Step"| string["string"]
   ROOT -->|"To Step"| string["string"]
-  ROOT -->|"All Steps"| string["string[]"]
   ROOT -->|"Current Length In Ticks"| uint64["uint64"]
   ROOT -->|"Total Length In Ticks"| uint64["uint64"]
   ROOT -->|"Enabled"| boolean["boolean"]

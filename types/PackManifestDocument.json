@@ -1,0 +1,71 @@
+{
+  "name": "PackManifestDocument",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "format_version",
+      "order": 0,
+      "type": "uint8",
+      "optional": false,
+      "constraints": {
+        "minimum": 0.0,
+        "maximum": 255.0
+      }
+    },
+    {
+      "name": "header",
+      "order": 1,
+      "type": "Header",
+      "optional": false
+    },
+    {
+      "name": "modules",
+      "order": 2,
+      "type": "Module[]",
+      "optional": false,
+      "constraints": {
+        "minItems": 1
+      }
+    },
+    {
+      "name": "dependencies",
+      "order": 3,
+      "type": "PackDependency | NativeModuleDependency[]",
+      "optional": true
+    },
+    {
+      "name": "settings",
+      "order": 4,
+      "type": "LabelSetting | SliderSetting | ToggleSetting | DropdownSetting | MultiSelectSetting[]",
+      "optional": true,
+      "constraints": {
+        "minItems": 1,
+        "maxItems": 50
+      }
+    },
+    {
+      "name": "subpacks",
+      "order": 5,
+      "type": "Subpack[]",
+      "optional": true
+    },
+    {
+      "name": "capabilities",
+      "order": 6,
+      "type": "string[]",
+      "optional": true
+    },
+    {
+      "name": "metadata",
+      "order": 7,
+      "type": "Metadata",
+      "optional": true
+    },
+    {
+      "name": "has_education_metadata",
+      "order": 8,
+      "type": "boolean",
+      "optional": true
+    }
+  ]
+}

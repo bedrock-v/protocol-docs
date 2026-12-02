@@ -1,0 +1,81 @@
+{
+  "name": "RemotePackSettingsPack",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "PackId",
+      "order": 0,
+      "type": "mce__UUID",
+      "optional": false
+    },
+    {
+      "name": "PackVersion",
+      "order": 1,
+      "type": "SemVersion",
+      "optional": false
+    },
+    {
+      "name": "ContentId",
+      "order": 2,
+      "type": "string",
+      "optional": false,
+      "constraints": {
+        "maxLength": 256
+      }
+    },
+    {
+      "name": "Name",
+      "order": 3,
+      "type": "string",
+      "optional": false,
+      "constraints": {
+        "maxLength": 256
+      }
+    },
+    {
+      "name": "Description",
+      "order": 4,
+      "type": "string",
+      "optional": false,
+      "constraints": {
+        "maxLength": 1024
+      }
+    },
+    {
+      "name": "IsMarketplaceItem",
+      "order": 5,
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "IsPlatformLocked",
+      "order": 6,
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "IsAddon",
+      "order": 7,
+      "type": "boolean",
+      "optional": false
+    },
+    {
+      "name": "SettingsDef",
+      "order": 8,
+      "type": "LabelSetting | SliderSetting | ToggleSetting | DropdownSetting | MultiSelectSetting[]",
+      "optional": false
+    },
+    {
+      "name": "SettingsValues",
+      "order": 9,
+      "type": "object",
+      "optional": false
+    },
+    {
+      "name": "LocalizationKeys",
+      "order": 10,
+      "type": "RemotePackSettingsLocalization[]",
+      "optional": false
+    }
+  ]
+}

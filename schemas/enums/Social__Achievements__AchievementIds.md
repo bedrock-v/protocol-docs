@@ -1,10 +1,10 @@
-# MinecraftEventing::AchievementIds
+# Social::Achievements::AchievementIds
 
 `enum` - wire `uint8`
 
 ```mermaid
 flowchart TB
-  ROOT(["MinecraftEventing::AchievementIds"])
+  ROOT(["Social::Achievements::AchievementIds"])
   ROOT --> ChestFullOfCobblestone["ChestFullOfCobblestone"]
   ROOT --> DiamondForYou["DiamondForYou"]
   ROOT --> IronBelly["IronBelly"]

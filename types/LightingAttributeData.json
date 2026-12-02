@@ -1,0 +1,80 @@
+{
+  "name": "LightingAttributeData",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "sunIlluminance",
+      "order": 0,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "sunColor",
+      "order": 1,
+      "type": "Color255RGB",
+      "optional": true
+    },
+    {
+      "name": "moonIlluminance",
+      "order": 2,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "moonColor",
+      "order": 3,
+      "type": "Color255RGB",
+      "optional": true
+    },
+    {
+      "name": "orbitalOffsetDegrees",
+      "order": 4,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "flashIlluminance",
+      "order": 5,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "flashColor",
+      "order": 6,
+      "type": "Color255RGB",
+      "optional": true
+    },
+    {
+      "name": "emissiveDesaturation",
+      "order": 7,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "ambientIlluminance",
+      "order": 8,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "ambientColor",
+      "order": 9,
+      "type": "Color255RGB",
+      "optional": true
+    },
+    {
+      "name": "skyIntensity",
+      "order": 10,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "operation",
+      "order": 11,
+      "type": "CompositeAttributeOperation",
+      "optional": true,
+      "underlyingType": "int32",
+      "default": "override"
+    }
+  ]
+}

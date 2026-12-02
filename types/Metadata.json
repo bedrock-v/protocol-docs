@@ -1,0 +1,36 @@
+{
+  "name": "Metadata",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "authors",
+      "order": 0,
+      "type": "string[]",
+      "optional": true
+    },
+    {
+      "name": "url",
+      "order": 1,
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "license",
+      "order": 2,
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "product_type",
+      "order": 3,
+      "type": "string",
+      "optional": true
+    },
+    {
+      "name": "generated_with",
+      "order": 4,
+      "type": "object",
+      "optional": true
+    }
+  ]
+}

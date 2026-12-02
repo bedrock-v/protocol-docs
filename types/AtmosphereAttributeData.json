@@ -1,0 +1,74 @@
+{
+  "name": "AtmosphereAttributeData",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "skyZenithColor",
+      "order": 0,
+      "type": "Color255RGB",
+      "optional": true
+    },
+    {
+      "name": "skyHorizonColor",
+      "order": 1,
+      "type": "Color255RGB",
+      "optional": true
+    },
+    {
+      "name": "horizonBlendMin",
+      "order": 2,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "horizonBlendStart",
+      "order": 3,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "horizonBlendMieStart",
+      "order": 4,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "horizonBlendMax",
+      "order": 5,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "rayleighStrength",
+      "order": 6,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "sunMieStrength",
+      "order": 7,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "moonMieStrength",
+      "order": 8,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "sunGlareShape",
+      "order": 9,
+      "type": "float",
+      "optional": true
+    },
+    {
+      "name": "operation",
+      "order": 10,
+      "type": "CompositeAttributeOperation",
+      "optional": true,
+      "underlyingType": "int32",
+      "default": "override"
+    }
+  ]
+}

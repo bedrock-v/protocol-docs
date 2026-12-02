@@ -1,0 +1,5 @@
+{
+  "name": "SemVersionProxy",
+  "kind": "alias",
+  "type": "string"
+}

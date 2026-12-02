@@ -1,0 +1,34 @@
+{
+  "name": "ToggleSetting",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "type",
+      "order": 0,
+      "type": "SettingType",
+      "optional": false,
+      "underlyingType": "uint8"
+    },
+    {
+      "name": "name",
+      "order": 1,
+      "type": "string",
+      "optional": false,
+      "constraints": {
+        "pattern": "^(?:(?!^(minecraft):).)+:(?:.)+$"
+      }
+    },
+    {
+      "name": "text",
+      "order": 2,
+      "type": "string",
+      "optional": false
+    },
+    {
+      "name": "default",
+      "order": 3,
+      "type": "boolean",
+      "optional": false
+    }
+  ]
+}

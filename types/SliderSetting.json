@@ -1,0 +1,52 @@
+{
+  "name": "SliderSetting",
+  "kind": "struct",
+  "fields": [
+    {
+      "name": "type",
+      "order": 0,
+      "type": "SettingType",
+      "optional": false,
+      "underlyingType": "uint8"
+    },
+    {
+      "name": "name",
+      "order": 1,
+      "type": "string",
+      "optional": false,
+      "constraints": {
+        "pattern": "^(?:(?!^(minecraft):).)+:(?:.)+$"
+      }
+    },
+    {
+      "name": "text",
+      "order": 2,
+      "type": "string",
+      "optional": false
+    },
+    {
+      "name": "min",
+      "order": 3,
+      "type": "float",
+      "optional": false
+    },
+    {
+      "name": "max",
+      "order": 4,
+      "type": "float",
+      "optional": false
+    },
+    {
+      "name": "step",
+      "order": 5,
+      "type": "float",
+      "optional": false
+    },
+    {
+      "name": "default",
+      "order": 6,
+      "type": "float",
+      "optional": false
+    }
+  ]
+}

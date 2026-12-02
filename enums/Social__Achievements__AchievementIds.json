@@ -1,5 +1,5 @@
 {
-  "name": "MinecraftEventing::AchievementIds",
+  "name": "Social::Achievements::AchievementIds",
   "kind": "enum",
   "underlyingType": "uint8",
   "values": [

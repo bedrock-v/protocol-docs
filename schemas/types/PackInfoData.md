@@ -13,6 +13,7 @@ flowchart LR
   ROOT -->|"Has Scripts"| boolean["boolean"]
   ROOT -->|"Is Addon Pack"| boolean["boolean"]
   ROOT -->|"Is Ray Tracing Capable"| boolean["boolean"]
+  ROOT -->|"Is Premium Pack"| boolean["boolean"]
   ROOT -->|"CDN URL"| string["string"]
 ```
 
